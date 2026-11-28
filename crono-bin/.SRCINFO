@@ -1,16 +1,16 @@
 pkgbase = crono-bin
 	pkgdesc = Command-line client for Cronometer daily nutrition totals (prebuilt release)
-	pkgver = 0.1.0
+	pkgver = 0.2.0
 	pkgrel = 1
 	url = https://code.segfault.me/alxbl/cronometer-cli
 	arch = x86_64
 	license = AGPL-3.0-or-later
 	depends = gcc-libs
-	provides = crono=0.1.0
+	provides = crono=0.2.0
 	conflicts = crono
 	options = !strip
 	options = !debug
-	source_x86_64 = crono-0.1.0-x86_64-linux.tar.gz::https://code.segfault.me/alxbl/cronometer-cli/releases/download/v0.1.0/crono-0.1.0-x86_64-linux.tar.gz
-	sha256sums_x86_64 = 3a7909c61d50f7f638741d48df83522dc4d80a8f6811be12249f2a0a7ab9d81d
+	source_x86_64 = crono-0.2.0-x86_64-linux.tar.gz::https://code.segfault.me/alxbl/cronometer-cli/releases/download/v0.2.0/crono-0.2.0-x86_64-linux.tar.gz
+	sha256sums_x86_64 = d945652ace84984084386f27ceda4507fb729184c68260115b4a5b4f03cdf2a1
 
 pkgname = crono-bin

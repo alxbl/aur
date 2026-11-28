@@ -1,7 +1,7 @@
 # Maintainer: alxbl
 
 pkgname=crono-bin
-pkgver=0.1.0
+pkgver=0.2.0
 pkgrel=1
 pkgdesc='Command-line client for Cronometer daily nutrition totals (prebuilt release)'
 arch=('x86_64')
@@ -13,7 +13,7 @@ conflicts=('crono')
 options=('!strip' '!debug')
 source_x86_64=("crono-${pkgver}-x86_64-linux.tar.gz::https://code.segfault.me/alxbl/cronometer-cli/releases/download/v${pkgver}/crono-${pkgver}-x86_64-linux.tar.gz")
 # Placeholder until the first release; update/crono-bin.sh fills in the real checksum.
-sha256sums_x86_64=('3a7909c61d50f7f638741d48df83522dc4d80a8f6811be12249f2a0a7ab9d81d')
+sha256sums_x86_64=('d945652ace84984084386f27ceda4507fb729184c68260115b4a5b4f03cdf2a1')
 
 package() {
   cd "crono-${pkgver}-x86_64-linux"
