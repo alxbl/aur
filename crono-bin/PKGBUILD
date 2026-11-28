@@ -1,0 +1,22 @@
+# Maintainer: alxbl
+
+pkgname=crono-bin
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Command-line client for Cronometer daily nutrition totals (prebuilt release)'
+arch=('x86_64')
+url='https://code.segfault.me/alxbl/cronometer-cli'
+license=('AGPL-3.0-or-later')
+depends=('gcc-libs')
+provides=("crono=${pkgver}")
+conflicts=('crono')
+options=('!strip' '!debug')
+source_x86_64=("crono-${pkgver}-x86_64-linux.tar.gz::https://code.segfault.me/alxbl/cronometer-cli/releases/download/v${pkgver}/crono-${pkgver}-x86_64-linux.tar.gz")
+# Placeholder until the first release; update/crono-bin.sh fills in the real checksum.
+sha256sums_x86_64=('3a7909c61d50f7f638741d48df83522dc4d80a8f6811be12249f2a0a7ab9d81d')
+
+package() {
+  cd "crono-${pkgver}-x86_64-linux"
+  install -Dm755 crono "$pkgdir/usr/bin/crono"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
