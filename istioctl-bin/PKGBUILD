@@ -1,7 +1,7 @@
 # Maintainer: alxbl
 
 pkgname=istioctl-bin
-pkgver=1.31.4
+pkgver=1.32.2
 pkgrel=1
 pkgdesc='Istio service mesh command-line tool'
 arch=('x86_64' 'aarch64')
@@ -14,8 +14,8 @@ source=("istio-LICENSE-${pkgver}::https://raw.githubusercontent.com/istio/istio/
 source_x86_64=("istioctl-${pkgver}-amd64.tar.gz::https://github.com/istio/istio/releases/download/${pkgver}/istioctl-${pkgver}-linux-amd64.tar.gz")
 source_aarch64=("istioctl-${pkgver}-arm64.tar.gz::https://github.com/istio/istio/releases/download/${pkgver}/istioctl-${pkgver}-linux-arm64.tar.gz")
 sha256sums=('9fa6e54dafda853bb3cdc01486b677a55102f0d488282a85ba6e426d9125f8c5')
-sha256sums_x86_64=('7c00227d87f280c2450483e3518e3a73af62c057363b779ea80931c409e8852e')
-sha256sums_aarch64=('3a1a82af8788059192d411e92d952c32d31a69bc20a039b3915f536d395e0c24')
+sha256sums_x86_64=('c227513cc33f90c84c303d50642eee987c3a9081a1a07ed8a989625503abc9e1')
+sha256sums_aarch64=('6c264cd9f87c89d41caedaa42b36159ceebe7d41d8110ff140779311042258db')
 
 package() {
   install -Dm755 istioctl "$pkgdir/usr/bin/istioctl"

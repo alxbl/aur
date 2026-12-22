@@ -1,20 +1,20 @@
 pkgbase = istioctl-bin
 	pkgdesc = Istio service mesh command-line tool
-	pkgver = 1.31.4
+	pkgver = 1.32.2
 	pkgrel = 1
 	url = https://istio.io
 	arch = x86_64
 	arch = aarch64
 	license = Apache-2.0
-	provides = istioctl=1.31.4
+	provides = istioctl=1.32.2
 	conflicts = istioctl
 	options = !strip
 	options = !debug
-	source = istio-LICENSE-1.31.4::https://raw.githubusercontent.com/istio/istio/1.31.4/LICENSE
+	source = istio-LICENSE-1.32.2::https://raw.githubusercontent.com/istio/istio/1.32.2/LICENSE
 	sha256sums = 9fa6e54dafda853bb3cdc01486b677a55102f0d488282a85ba6e426d9125f8c5
-	source_x86_64 = istioctl-1.31.4-amd64.tar.gz::https://github.com/istio/istio/releases/download/1.31.4/istioctl-1.31.4-linux-amd64.tar.gz
-	sha256sums_x86_64 = 7c00227d87f280c2450483e3518e3a73af62c057363b779ea80931c409e8852e
-	source_aarch64 = istioctl-1.31.4-arm64.tar.gz::https://github.com/istio/istio/releases/download/1.31.4/istioctl-1.31.4-linux-arm64.tar.gz
-	sha256sums_aarch64 = 3a1a82af8788059192d411e92d952c32d31a69bc20a039b3915f536d395e0c24
+	source_x86_64 = istioctl-1.32.2-amd64.tar.gz::https://github.com/istio/istio/releases/download/1.32.2/istioctl-1.32.2-linux-amd64.tar.gz
+	sha256sums_x86_64 = c227513cc33f90c84c303d50642eee987c3a9081a1a07ed8a989625503abc9e1
+	source_aarch64 = istioctl-1.32.2-arm64.tar.gz::https://github.com/istio/istio/releases/download/1.32.2/istioctl-1.32.2-linux-arm64.tar.gz
+	sha256sums_aarch64 = 6c264cd9f87c89d41caedaa42b36159ceebe7d41d8110ff140779311042258db
 
 pkgname = istioctl-bin
